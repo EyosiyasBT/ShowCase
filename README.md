@@ -3,6 +3,16 @@ Welcome to **ShowCase**, a collection of projects, ideas, and experiments I’ve
 
 ---
 
+## SpotR
+**SpotR** is a simple, fast gym log for Android: log sets, see your progress and where you are behind, all stored on your own phone. Being prepared for Google Play. [Read more](SpotR/README.md)
+
+<p align="center">
+  <img src="SpotR/images/stats-overview.png" alt="SpotR Stats" width="200" />
+  <img src="SpotR/images/progress.png" alt="SpotR Progress" width="200" />
+</p>
+
+---
+
 ## PokR - v1.0
 **PokR** is a proof-of-concept tool designed to calculate the winning probability in Texas Hold'em poker (1 deck, 2-hand poker with 5 community cards). It combines object detection with automated probability calculation to make analyzing poker scenarios easy and efficient. This version, v1.0, works with both a physical camera and with screenrecording.\
 *This project from the research, exploration, training, programming, fixing the gui, and writing the documentation has taken me 39 hours and 10 minutes.*
