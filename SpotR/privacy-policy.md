@@ -1,6 +1,6 @@
 # SpotR Privacy Policy
 
-**Effective date:** 22 December 2026
+**Effective date:** 30 December 2026
 **App:** SpotR (package `com.taye.spotr`)
 **Developer:** Eyosiyas Taye
 **Contact:** Eyosiyasbt+spotr@gmail.com
@@ -32,7 +32,10 @@ SpotR does not send any data over the internet, and it does not request Android'
 SpotR asks for the following, only for the features described:
 
 - **Notifications:** to alert you when a rest timer finishes. These are scheduled on your device.
+- **Exact alarms:** so the rest timer alert goes off at the second the countdown ends, even if the app is in the background or the screen is off.
 - **Vibration and sound:** to signal rest timer events.
+- **Run at startup and keep the device awake:** added by the notification library SpotR uses, so a scheduled timer alert is restored after the phone restarts and can sound while the screen is off.
+- **Network state:** also added by a library. SpotR does not use it to send or receive any data.
 
 SpotR does not access your contacts, location, camera or photos.
 
