@@ -32,7 +32,7 @@ SpotR does not send any data over the internet, and it does not request Android'
 SpotR asks for the following, only for the features described:
 
 - **Notifications:** to alert you when a rest timer finishes. These are scheduled on your device.
-- **Exact alarms:** so the rest timer alert goes off at the second the countdown ends, even if the app is in the background or the screen is off.
+- **Exact alarms (optional):** if you allow "Alarms & reminders" for SpotR in Android settings, the rest timer alert goes off at the second the countdown ends, even if the app is in the background or the screen is off. If you do not allow it, the alert still comes but Android may deliver it a little late.
 - **Vibration and sound:** to signal rest timer events.
 - **Run at startup and keep the device awake:** added by the notification library SpotR uses, so a scheduled timer alert is restored after the phone restarts and can sound while the screen is off.
 - **Network state:** also added by a library. SpotR does not use it to send or receive any data.
